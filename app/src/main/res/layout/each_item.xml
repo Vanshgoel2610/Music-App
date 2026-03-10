@@ -29,67 +29,25 @@
                 android:layout_width="100dp"
                 android:layout_height="100dp"
                 android:layout_gravity="center"
+                android:layout_weight="1"
                 android:scaleType="fitCenter"
                 android:src="@drawable/ic_launcher_background"
                 app:shapeAppearanceOverlay="@style/RoundedImage"/>
-
-            <LinearLayout
-                android:layout_width="100dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="20"
-                android:orientation="vertical"
-                android:gravity="center">
 
                 <TextView
                     android:id="@+id/name"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_weight="25"
+                    android:maxLines="3"
+                    android:ellipsize="marquee"
                     android:gravity="center"
                     android:text="Name"
                     android:textSize="25sp"
                     android:textStyle="italic"
                     android:fontFamily="monospace"/>
 
-                <SeekBar
-                    android:id="@+id/seekbar"
-                    android:layout_width="270dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="5dp"/>
-
-                <LinearLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="9dp">
-
-                    <FrameLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="10dp">
-
-                        <ImageView
-                            android:id="@+id/play"
-                            android:layout_width="40dp"
-                            android:layout_height="40dp"
-                            android:src="@drawable/baseline_play_circle_filled_24"
-                            android:visibility="visible"/>
-                        <ImageView
-                            android:id="@+id/pause"
-                            android:layout_width="40dp"
-                            android:layout_height="40dp"
-                            android:src="@drawable/outline_auto_read_pause_24"
-                            android:visibility="invisible"/>
-
-                    </FrameLayout>
-
-                    <ImageView
-                        android:id="@+id/stop"
-                        android:layout_width="40dp"
-                        android:layout_height="40dp"
-                        android:src="@drawable/rounded_autostop_24"
-                        android:layout_marginStart="10dp"/>
-
-                </LinearLayout>
-            </LinearLayout>
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 </LinearLayout>

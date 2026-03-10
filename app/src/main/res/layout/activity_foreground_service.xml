@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="#222222"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:id="@+id/notif_img"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/chaitanya" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingStart="8dp">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:id="@+id/notif_song"
+            android:textColor="@android:color/white"
+            android:textSize="17sp"
+            android:fontFamily="monospace"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:text="Song Name"/>
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:id="@+id/notif_artist"
+            android:textColor="#CCCCCC"
+            android:textSize="13sp"
+            android:text="Artist"
+            android:fontFamily="monospace"/>
+    </LinearLayout>
+
+<!--    use android here not app-->
+    <ImageView
+        android:id="@+id/notif_rewind"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/outline_fast_rewind_24"
+        android:tint="@android:color/white" />
+
+    <ImageView
+        android:id="@+id/notif_play_pause"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@drawable/baseline_play_circle_filled_24"
+        android:visibility="visible"
+        android:tint="@android:color/white" />
+
+    <ImageView
+        android:id="@+id/notif_forward"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/outline_fast_forward_24"
+        android:tint="@android:color/white" />
+
+</LinearLayout>
+
+
+
+
+<!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<androidx.cardview.widget.CardView-->
+<!--    xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    xmlns:tools="http://schemas.android.com/tools"-->
+<!--    android:id="@+id/main"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="150dp"-->
+<!--    app:cardCornerRadius="15dp"-->
+<!--    app:cardElevation="20dp"-->
+<!--    tools:context=".ForegroundService">-->
+
+<!--    <LinearLayout-->
+<!--        android:id="@+id/background_img"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:orientation="vertical"-->
+<!--        android:background="@drawable/chaitanya"-->
+<!--        android:padding="5dp">-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content">-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="45dp"-->
+<!--                android:layout_height="45dp"-->
+<!--                android:elevation="7dp"-->
+<!--                android:src="@drawable/chaitanya"/>-->
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_weight="1"-->
+<!--                android:layout_gravity="center"-->
+<!--                android:gravity="end"-->
+<!--                android:textSize="20sp"-->
+<!--                android:text="Music App"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:fontFamily="monospace"-->
+<!--                android:textStyle="bold"/>-->
+
+<!--        </LinearLayout>-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="horizontal"-->
+<!--            android:layout_marginTop="5dp">-->
+<!--            <LinearLayout-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_weight="1"-->
+<!--                android:orientation="vertical">-->
+
+<!--                <TextView-->
+<!--                    android:id="@+id/artist_song"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="Artist Song"-->
+<!--                    android:maxLines="1"-->
+<!--                    android:ellipsize="end"-->
+<!--                    android:textSize="17sp"-->
+<!--                    android:textStyle="bold"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:fontFamily="monospace"/>-->
+<!--                <TextView-->
+<!--                    android:id="@+id/artist_name"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="Artist Name"-->
+<!--                    android:textSize="13sp"-->
+<!--                    android:textStyle="italic"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:fontFamily="monospace"/>-->
+
+<!--            </LinearLayout>-->
+
+<!--            <FrameLayout-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_gravity="center">-->
+<!--                <ImageView-->
+<!--                    android:id="@+id/play"-->
+<!--                    android:layout_width="35dp"-->
+<!--                    android:layout_height="35dp"-->
+<!--                    android:src="@drawable/baseline_play_circle_filled_24"-->
+<!--                    android:visibility="visible"-->
+<!--                    app:tint="@color/white" />-->
+<!--                <ImageView-->
+<!--                    android:id="@+id/pause"-->
+<!--                    android:layout_width="35dp"-->
+<!--                    android:layout_height="35dp"-->
+<!--                    android:src="@drawable/outline_auto_read_pause_24"-->
+<!--                    android:visibility="invisible"-->
+<!--                    app:tint="@color/white" />-->
+<!--            </FrameLayout>-->
+
+<!--        </LinearLayout>-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:orientation="horizontal"-->
+<!--            android:gravity="center">-->
+
+<!--            <ImageView-->
+<!--                android:id="@+id/rewind"-->
+<!--                android:layout_width="30dp"-->
+<!--                android:layout_height="30dp"-->
+<!--                android:src="@drawable/outline_fast_rewind_24"-->
+<!--                app:tint="@color/white"/>-->
+
+<!--            <SeekBar-->
+<!--                android:layout_width="330dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:progress="30"-->
+<!--                android:progressTint="@color/white"-->
+<!--                android:thumbTint="@color/white"-->
+<!--                android:splitTrack="false"/>-->
+
+<!--            <ImageView-->
+<!--                android:id="@+id/forward"-->
+<!--                android:layout_width="30dp"-->
+<!--                android:layout_height="30dp"-->
+<!--                android:src="@drawable/outline_fast_forward_24"-->
+<!--                app:tint="@color/white"/>-->
+
+<!--        </LinearLayout>-->
+
+<!--    </LinearLayout>-->
+<!--</androidx.cardview.widget.CardView>-->

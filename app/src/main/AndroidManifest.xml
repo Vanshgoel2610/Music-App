@@ -17,29 +17,32 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MusicApp">
         <activity
+            android:name=".ForegroundService"
+            android:exported="false" />
+        <activity
+            android:name=".PlayMusic"
+            android:exported="false" />
+        <activity
             android:name=".SplashScreen"
             android:exported="true">
-
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-
         </activity>
         <activity
             android:name=".Music"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
-            android:exported="true">
-        </activity>
+            android:exported="true"></activity>
 
-        <service android:name=".ForegroundService"
-            android:foregroundServiceType="mediaPlayback"
+        <service
+            android:name=".ForegroundService"
             android:enabled="true"
-            android:exported="false"/>
-
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
     </application>
 
 </manifest>

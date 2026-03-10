@@ -46,9 +46,7 @@ RecyclerView.Adapter<ArtistAdapter.MyViewHolder>() {
         }
     }
 
-    override fun getItemCount(): Int {
-        return dataList.size
-    }
+    override fun getItemCount(): Int = dataList.size
 
     class MyViewHolder(itemView: View, listener: onClickListener): RecyclerView.ViewHolder(itemView) {
         val img = itemView.findViewById<ShapeableImageView>(R.id.artistImg)
@@ -56,7 +54,8 @@ RecyclerView.Adapter<ArtistAdapter.MyViewHolder>() {
 
         init {
             itemView.setOnClickListener {
-                listener.onClicking(adapterPosition)
+                val pos = adapterPosition
+                if (pos != RecyclerView.NO_POSITION) listener.onClicking(pos)
             }
         }
     }
